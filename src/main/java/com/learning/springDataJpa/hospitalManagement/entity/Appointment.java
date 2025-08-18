@@ -24,11 +24,13 @@ public class Appointment {
 
 
    @ManyToOne
+   @ToString.Exclude
    @JoinColumn(nullable = false, name = "patient_id")
    private Patient patient;
 
 
    @ManyToOne
+   @ToString.Exclude
    @JoinColumn(nullable = false)
    private Doctor doctor;
 }
